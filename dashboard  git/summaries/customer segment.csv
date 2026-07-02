@@ -1,0 +1,5 @@
+segment,num_customers,avg_spend,segment_total_revenue
+"1. One-time",5045,836,4218251
+"2. Casual",4097,2797,11457582
+"3. Regular",8835,5617,49629709
+"4. Loyal",1842,9457,17420628

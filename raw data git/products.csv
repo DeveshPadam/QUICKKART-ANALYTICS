@@ -1,0 +1,301 @@
+product_id,product_name,category,subcategory,brand,mrp,selling_price,cost_price,pack_size,shelf_life_days,is_perishable
+1,Heritage Milk Pack of 6,Dairy & Eggs,Milk,Heritage,89.1,84.64,63.5,Pack of 6,3,1
+2,Amul Milk 500g,Dairy & Eggs,Milk,Amul,38.26,34.64,22.98,500g,3,1
+3,Amul Milk 200g,Dairy & Eggs,Milk,Amul,39.32,37.95,27.42,200g,3,1
+4,Heritage Milk 1kg,Dairy & Eggs,Milk,Heritage,60.7,58.15,41.07,1kg,3,1
+5,Mother Dairy Milk 200ml,Dairy & Eggs,Milk,Mother Dairy,64.73,64.2,49.19,200ml,3,1
+6,Nandini Milk 500ml,Dairy & Eggs,Milk,Nandini,80.31,73.19,59.17,500ml,3,1
+7,Mother Dairy Milk 500ml,Dairy & Eggs,Milk,Mother Dairy,91.7,85.42,73.41,500ml,3,1
+8,Amul Milk 1kg,Dairy & Eggs,Milk,Amul,84.21,81.44,57.07,1kg,3,1
+9,Amul Milk 200ml,Dairy & Eggs,Milk,Amul,52.07,50.72,37.4,200ml,3,1
+10,Mother Dairy Milk 1L,Dairy & Eggs,Milk,Mother Dairy,88.74,87.74,71.81,1L,3,1
+11,Amul Milk 500g,Dairy & Eggs,Milk,Amul,71.39,66.14,48.2,500g,3,1
+12,Mother Dairy Milk Single,Dairy & Eggs,Milk,Mother Dairy,51.54,49.41,38.92,Single,3,1
+13,Nandini Curd 100g,Dairy & Eggs,Curd,Nandini,72.83,67.75,53.68,100g,5,1
+14,Epigamia Curd 500g,Dairy & Eggs,Curd,Epigamia,109.81,103.45,66.69,500g,5,1
+15,Mother Dairy Curd 500g,Dairy & Eggs,Curd,Mother Dairy,86.0,84.11,67.08,500g,5,1
+16,Mother Dairy Curd 1L,Dairy & Eggs,Curd,Mother Dairy,42.25,38.19,30.54,1L,5,1
+17,Mother Dairy Curd 250g,Dairy & Eggs,Curd,Mother Dairy,148.82,136.93,112.19,250g,5,1
+18,Amul Curd 1kg,Dairy & Eggs,Curd,Amul,170.45,161.73,114.54,1kg,5,1
+19,Mother Dairy Curd 100g,Dairy & Eggs,Curd,Mother Dairy,59.02,57.73,47.36,100g,5,1
+20,Epigamia Curd 1L,Dairy & Eggs,Curd,Epigamia,132.87,125.79,104.43,1L,5,1
+21,Epigamia Curd Pack of 4,Dairy & Eggs,Curd,Epigamia,101.12,100.59,68.94,Pack of 4,5,1
+22,Mother Dairy Curd 500ml,Dairy & Eggs,Curd,Mother Dairy,177.23,164.44,118.43,500ml,5,1
+23,Mother Dairy Curd Pack of 4,Dairy & Eggs,Curd,Mother Dairy,42.27,39.36,33.92,Pack of 4,5,1
+24,Epigamia Curd Single,Dairy & Eggs,Curd,Epigamia,55.35,51.91,34.48,Single,5,1
+25,Govardhan Paneer 500ml,Dairy & Eggs,Paneer,Govardhan,103.5,95.19,70.9,500ml,4,1
+26,Govardhan Paneer 1kg,Dairy & Eggs,Paneer,Govardhan,242.17,231.03,177.21,1kg,4,1
+27,Govardhan Paneer 200ml,Dairy & Eggs,Paneer,Govardhan,229.86,211.62,144.28,200ml,4,1
+28,Mother Dairy Paneer 500ml,Dairy & Eggs,Paneer,Mother Dairy,203.26,190.0,134.26,500ml,4,1
+29,Mother Dairy Paneer 200ml,Dairy & Eggs,Paneer,Mother Dairy,199.66,186.72,123.32,200ml,4,1
+30,Amul Paneer 200ml,Dairy & Eggs,Paneer,Amul,162.58,147.14,98.47,200ml,4,1
+31,Govardhan Paneer 200ml,Dairy & Eggs,Paneer,Govardhan,238.3,220.94,193.69,200ml,4,1
+32,Amul Paneer 250g,Dairy & Eggs,Paneer,Amul,95.69,92.32,76.92,250g,4,1
+33,Mother Dairy Paneer 500g,Dairy & Eggs,Paneer,Mother Dairy,150.08,146.42,104.45,500g,4,1
+34,Govardhan Paneer Pack of 6,Dairy & Eggs,Paneer,Govardhan,127.85,122.18,86.09,Pack of 6,4,1
+35,Amul Paneer 200g,Dairy & Eggs,Paneer,Amul,100.06,92.47,72.31,200g,4,1
+36,Govardhan Paneer 1L,Dairy & Eggs,Paneer,Govardhan,102.66,97.77,63.5,1L,4,1
+37,Suguna Eggs 200ml,Dairy & Eggs,Eggs,Suguna,157.05,146.89,118.43,200ml,14,1
+38,Keggs Eggs Pack of 6,Dairy & Eggs,Eggs,Keggs,73.65,72.92,48.43,Pack of 6,14,1
+39,Keggs Eggs 200ml,Dairy & Eggs,Eggs,Keggs,145.59,143.12,114.67,200ml,14,1
+40,Suguna Eggs Single,Dairy & Eggs,Eggs,Suguna,148.96,146.73,120.01,Single,14,1
+41,Suguna Eggs 500g,Dairy & Eggs,Eggs,Suguna,162.42,156.58,108.31,500g,14,1
+42,Eggoz Eggs 1kg,Dairy & Eggs,Eggs,Eggoz,217.2,205.02,170.42,1kg,14,1
+43,Suguna Eggs 100g,Dairy & Eggs,Eggs,Suguna,85.18,77.44,66.71,100g,14,1
+44,Eggoz Eggs Pack of 6,Dairy & Eggs,Eggs,Eggoz,238.77,219.66,143.4,Pack of 6,14,1
+45,Eggoz Eggs 1L,Dairy & Eggs,Eggs,Eggoz,103.93,103.0,78.68,1L,14,1
+46,Suguna Eggs 500ml,Dairy & Eggs,Eggs,Suguna,79.19,74.91,52.17,500ml,14,1
+47,Keggs Eggs 250g,Dairy & Eggs,Eggs,Keggs,182.3,182.08,126.22,250g,14,1
+48,Keggs Eggs Pack of 4,Dairy & Eggs,Eggs,Keggs,124.36,113.65,83.06,Pack of 4,14,1
+49,Local Fruits Pack of 4,Fruits & Vegetables,Fruits,Local,87.86,79.44,69.77,Pack of 4,5,1
+50,Imported Fruits 100g,Fruits & Vegetables,Fruits,Imported,339.85,337.84,222.6,100g,5,1
+51,Local Fruits 1L,Fruits & Vegetables,Fruits,Local,235.38,215.48,186.36,1L,5,1
+52,Imported Fruits 250g,Fruits & Vegetables,Fruits,Imported,133.98,131.48,95.86,250g,5,1
+53,FreshKart Fruits Single,Fruits & Vegetables,Fruits,FreshKart,264.78,246.09,187.87,Single,5,1
+54,Local Fruits 200g,Fruits & Vegetables,Fruits,Local,139.11,126.64,102.54,200g,5,1
+55,Imported Fruits 1kg,Fruits & Vegetables,Fruits,Imported,118.82,117.92,73.83,1kg,5,1
+56,Imported Fruits 1kg,Fruits & Vegetables,Fruits,Imported,89.26,80.39,60.17,1kg,5,1
+57,Imported Fruits 100g,Fruits & Vegetables,Fruits,Imported,329.48,312.09,233.32,100g,5,1
+58,Imported Fruits Pack of 6,Fruits & Vegetables,Fruits,Imported,217.76,205.77,140.61,Pack of 6,5,1
+59,Local Fruits 500ml,Fruits & Vegetables,Fruits,Local,76.51,69.74,48.63,500ml,5,1
+60,Imported Fruits 250g,Fruits & Vegetables,Fruits,Imported,324.58,317.4,236.12,250g,5,1
+61,Local Vegetables 500g,Fruits & Vegetables,Vegetables,Local,39.1,38.02,27.55,500g,4,1
+62,Local Vegetables 1kg,Fruits & Vegetables,Vegetables,Local,88.37,86.61,70.54,1kg,4,1
+63,Local Vegetables 200ml,Fruits & Vegetables,Vegetables,Local,90.15,88.12,70.38,200ml,4,1
+64,FreshKart Vegetables Pack of 6,Fruits & Vegetables,Vegetables,FreshKart,23.19,22.92,18.64,Pack of 6,4,1
+65,Local Vegetables 250g,Fruits & Vegetables,Vegetables,Local,125.05,114.04,98.41,250g,4,1
+66,Local Vegetables 100g,Fruits & Vegetables,Vegetables,Local,145.66,140.53,93.25,100g,4,1
+67,FreshKart Vegetables 200ml,Fruits & Vegetables,Vegetables,FreshKart,29.23,27.21,23.48,200ml,4,1
+68,FreshKart Vegetables 200g,Fruits & Vegetables,Vegetables,FreshKart,167.7,153.21,131.05,200g,4,1
+69,FreshKart Vegetables Pack of 4,Fruits & Vegetables,Vegetables,FreshKart,124.48,115.8,83.54,Pack of 4,4,1
+70,Local Vegetables 250g,Fruits & Vegetables,Vegetables,Local,29.96,28.51,20.59,250g,4,1
+71,FreshKart Vegetables 500g,Fruits & Vegetables,Vegetables,FreshKart,153.85,146.01,111.67,500g,4,1
+72,FreshKart Vegetables 250g,Fruits & Vegetables,Vegetables,FreshKart,112.88,108.37,77.99,250g,4,1
+73,Lays Chips Single,Snacks & Branded Foods,Chips,Lays,21.64,20.75,16.55,Single,180,0
+74,Too Yumm Chips 200g,Snacks & Branded Foods,Chips,Too Yumm,53.38,49.15,38.43,200g,180,0
+75,Kurkure Chips 200g,Snacks & Branded Foods,Chips,Kurkure,50.25,47.75,37.42,200g,180,0
+76,Lays Chips 500ml,Snacks & Branded Foods,Chips,Lays,35.15,34.16,28.59,500ml,180,0
+77,Too Yumm Chips 500ml,Snacks & Branded Foods,Chips,Too Yumm,41.56,38.57,31.75,500ml,180,0
+78,Too Yumm Chips 1L,Snacks & Branded Foods,Chips,Too Yumm,70.35,70.18,53.09,1L,180,0
+79,Bingo Chips 200ml,Snacks & Branded Foods,Chips,Bingo,71.29,71.25,49.4,200ml,180,0
+80,Bingo Chips 200g,Snacks & Branded Foods,Chips,Bingo,44.99,41.96,35.93,200g,180,0
+81,Kurkure Chips 200ml,Snacks & Branded Foods,Chips,Kurkure,47.37,45.5,29.33,200ml,180,0
+82,Bingo Chips 500ml,Snacks & Branded Foods,Chips,Bingo,74.65,69.03,47.48,500ml,180,0
+83,Kurkure Chips 1L,Snacks & Branded Foods,Chips,Kurkure,40.66,39.06,29.64,1L,180,0
+84,Lays Chips 250g,Snacks & Branded Foods,Chips,Lays,13.62,12.53,9.35,250g,180,0
+85,Sunfeast Biscuits 500ml,Snacks & Branded Foods,Biscuits,Sunfeast,188.57,181.83,130.45,500ml,180,0
+86,Britannia Biscuits 500g,Snacks & Branded Foods,Biscuits,Britannia,176.75,161.91,124.37,500g,180,0
+87,Sunfeast Biscuits Single,Snacks & Branded Foods,Biscuits,Sunfeast,75.61,75.59,60.3,Single,180,0
+88,Parle Biscuits 200ml,Snacks & Branded Foods,Biscuits,Parle,188.33,187.2,129.6,200ml,180,0
+89,Unibic Biscuits 200g,Snacks & Branded Foods,Biscuits,Unibic,211.58,201.82,151.28,200g,180,0
+90,Sunfeast Biscuits 100g,Snacks & Branded Foods,Biscuits,Sunfeast,174.29,170.13,118.58,100g,180,0
+91,Parle Biscuits Pack of 4,Snacks & Branded Foods,Biscuits,Parle,164.73,158.28,103.98,Pack of 4,180,0
+92,Parle Biscuits Single,Snacks & Branded Foods,Biscuits,Parle,79.55,74.74,64.18,Single,180,0
+93,Sunfeast Biscuits 200g,Snacks & Branded Foods,Biscuits,Sunfeast,191.29,179.58,116.14,200g,180,0
+94,Britannia Biscuits 100g,Snacks & Branded Foods,Biscuits,Britannia,117.5,115.4,72.18,100g,180,0
+95,Parle Biscuits 100g,Snacks & Branded Foods,Biscuits,Parle,180.02,164.51,134.65,100g,180,0
+96,Sunfeast Biscuits 500ml,Snacks & Branded Foods,Biscuits,Sunfeast,188.86,174.23,141.0,500ml,180,0
+97,Amul Chocolate 100g,Snacks & Branded Foods,Chocolate,Amul,536.44,505.77,410.1,100g,270,0
+98,Amul Chocolate 200g,Snacks & Branded Foods,Chocolate,Amul,263.39,237.78,162.33,200g,270,0
+99,Nestle Chocolate 500g,Snacks & Branded Foods,Chocolate,Nestle,80.21,75.95,56.09,500g,270,0
+100,Ferrero Chocolate 250g,Snacks & Branded Foods,Chocolate,Ferrero,523.83,508.79,339.76,250g,270,0
+101,Nestle Chocolate 200ml,Snacks & Branded Foods,Chocolate,Nestle,322.75,311.35,237.8,200ml,270,0
+102,Cadbury Chocolate Single,Snacks & Branded Foods,Chocolate,Cadbury,443.96,435.13,305.5,Single,270,0
+103,Nestle Chocolate Pack of 6,Snacks & Branded Foods,Chocolate,Nestle,380.0,367.04,272.84,Pack of 6,270,0
+104,Amul Chocolate Pack of 6,Snacks & Branded Foods,Chocolate,Amul,58.59,53.54,36.07,Pack of 6,270,0
+105,Nestle Chocolate 1L,Snacks & Branded Foods,Chocolate,Nestle,196.04,179.09,136.76,1L,270,0
+106,Nestle Chocolate Pack of 4,Snacks & Branded Foods,Chocolate,Nestle,321.28,306.03,253.43,Pack of 4,270,0
+107,Nestle Chocolate 1L,Snacks & Branded Foods,Chocolate,Nestle,202.12,184.98,145.38,1L,270,0
+108,Cadbury Chocolate Pack of 6,Snacks & Branded Foods,Chocolate,Cadbury,257.11,251.13,165.61,Pack of 6,270,0
+109,Coca Cola Soft Drinks Pack of 4,Beverages,Soft Drinks,Coca Cola,73.44,66.29,53.34,Pack of 4,180,0
+110,Coca Cola Soft Drinks 1kg,Beverages,Soft Drinks,Coca Cola,20.07,18.44,14.85,1kg,180,0
+111,ThumsUp Soft Drinks 200g,Beverages,Soft Drinks,ThumsUp,55.24,50.53,42.65,200g,180,0
+112,ThumsUp Soft Drinks Single,Beverages,Soft Drinks,ThumsUp,73.26,70.32,51.1,Single,180,0
+113,Pepsi Soft Drinks Pack of 6,Beverages,Soft Drinks,Pepsi,34.19,32.46,23.71,Pack of 6,180,0
+114,Pepsi Soft Drinks 200g,Beverages,Soft Drinks,Pepsi,56.19,52.53,45.13,200g,180,0
+115,Sprite Soft Drinks 500g,Beverages,Soft Drinks,Sprite,76.86,75.85,53.57,500g,180,0
+116,Pepsi Soft Drinks Pack of 6,Beverages,Soft Drinks,Pepsi,47.26,43.79,33.87,Pack of 6,180,0
+117,ThumsUp Soft Drinks 1L,Beverages,Soft Drinks,ThumsUp,40.06,38.78,25.79,1L,180,0
+118,Sprite Soft Drinks 1L,Beverages,Soft Drinks,Sprite,79.91,74.2,49.05,1L,180,0
+119,Coca Cola Soft Drinks Single,Beverages,Soft Drinks,Coca Cola,26.23,24.71,19.34,Single,180,0
+120,Coca Cola Soft Drinks 200ml,Beverages,Soft Drinks,Coca Cola,80.59,77.13,59.97,200ml,180,0
+121,Tropicana Juice 200ml,Beverages,Juice,Tropicana,104.56,95.01,69.68,200ml,180,0
+122,Tropicana Juice 500g,Beverages,Juice,Tropicana,178.97,169.3,136.39,500g,180,0
+123,Paper Boat Juice 500g,Beverages,Juice,Paper Boat,123.45,111.87,100.81,500g,180,0
+124,Paper Boat Juice 100g,Beverages,Juice,Paper Boat,121.2,113.15,74.24,100g,180,0
+125,B Natural Juice 100g,Beverages,Juice,B Natural,166.02,151.78,120.54,100g,180,0
+126,Paper Boat Juice Single,Beverages,Juice,Paper Boat,69.31,65.04,42.21,Single,180,0
+127,Real Juice Pack of 4,Beverages,Juice,Real,96.48,89.29,63.42,Pack of 4,180,0
+128,Real Juice Single,Beverages,Juice,Real,178.29,177.83,134.69,Single,180,0
+129,B Natural Juice Pack of 4,Beverages,Juice,B Natural,199.51,191.49,128.59,Pack of 4,180,0
+130,Paper Boat Juice Pack of 4,Beverages,Juice,Paper Boat,65.75,63.74,47.13,Pack of 4,180,0
+131,Tropicana Juice 1kg,Beverages,Juice,Tropicana,70.9,65.02,50.55,1kg,180,0
+132,B Natural Juice 250g,Beverages,Juice,B Natural,142.61,128.43,101.65,250g,180,0
+133,Nescafe Tea & Coffee 500g,Beverages,Tea & Coffee,Nescafe,546.6,523.81,432.35,500g,365,0
+134,Bru Tea & Coffee Single,Beverages,Tea & Coffee,Bru,357.58,333.2,245.19,Single,365,0
+135,Nescafe Tea & Coffee 500ml,Beverages,Tea & Coffee,Nescafe,268.34,265.56,198.35,500ml,365,0
+136,Nescafe Tea & Coffee 500ml,Beverages,Tea & Coffee,Nescafe,117.16,106.31,76.53,500ml,365,0
+137,Tata Tea Tea & Coffee 1L,Beverages,Tea & Coffee,Tata Tea,185.97,179.58,114.73,1L,365,0
+138,Tata Tea Tea & Coffee 1L,Beverages,Tea & Coffee,Tata Tea,623.69,618.04,507.85,1L,365,0
+139,Tata Tea Tea & Coffee 200ml,Beverages,Tea & Coffee,Tata Tea,338.23,323.04,214.25,200ml,365,0
+140,Nescafe Tea & Coffee Pack of 6,Beverages,Tea & Coffee,Nescafe,597.28,589.37,444.99,Pack of 6,365,0
+141,Nescafe Tea & Coffee 1kg,Beverages,Tea & Coffee,Nescafe,652.29,606.16,523.9,1kg,365,0
+142,Nescafe Tea & Coffee 1kg,Beverages,Tea & Coffee,Nescafe,625.11,592.66,496.09,1kg,365,0
+143,Tata Tea Tea & Coffee Pack of 4,Beverages,Tea & Coffee,Tata Tea,93.81,86.42,67.45,Pack of 4,365,0
+144,Tata Tea Tea & Coffee 500g,Beverages,Tea & Coffee,Tata Tea,254.57,248.16,195.68,500g,365,0
+145,Aashirvaad Atta & Flour 1kg,Staples,Atta & Flour,Aashirvaad,599.8,586.1,363.35,1kg,180,0
+146,Pillsbury Atta & Flour Pack of 6,Staples,Atta & Flour,Pillsbury,252.96,237.07,200.42,Pack of 6,180,0
+147,Pillsbury Atta & Flour 250g,Staples,Atta & Flour,Pillsbury,544.53,540.21,392.69,250g,180,0
+148,Pillsbury Atta & Flour 200ml,Staples,Atta & Flour,Pillsbury,665.48,639.29,409.54,200ml,180,0
+149,Pillsbury Atta & Flour 100g,Staples,Atta & Flour,Pillsbury,614.06,582.86,382.14,100g,180,0
+150,Pillsbury Atta & Flour 100g,Staples,Atta & Flour,Pillsbury,508.71,463.37,335.1,100g,180,0
+151,Aashirvaad Atta & Flour 1kg,Staples,Atta & Flour,Aashirvaad,262.77,245.03,212.41,1kg,180,0
+152,Fortune Atta & Flour 500g,Staples,Atta & Flour,Fortune,242.88,232.62,193.58,500g,180,0
+153,Fortune Atta & Flour Pack of 4,Staples,Atta & Flour,Fortune,307.47,297.27,191.33,Pack of 4,180,0
+154,Aashirvaad Atta & Flour Single,Staples,Atta & Flour,Aashirvaad,497.22,471.69,406.64,Single,180,0
+155,Fortune Atta & Flour Pack of 4,Staples,Atta & Flour,Fortune,608.81,567.49,369.52,Pack of 4,180,0
+156,Pillsbury Atta & Flour 250g,Staples,Atta & Flour,Pillsbury,317.26,312.28,234.81,250g,180,0
+157,Kohinoor Rice Single,Staples,Rice,Kohinoor,592.13,563.27,412.43,Single,365,0
+158,Daawat Rice 500g,Staples,Rice,Daawat,1245.91,1191.88,965.75,500g,365,0
+159,Daawat Rice 1L,Staples,Rice,Daawat,951.14,930.8,574.64,1L,365,0
+160,India Gate Rice 500g,Staples,Rice,India Gate,1196.36,1180.34,818.42,500g,365,0
+161,Kohinoor Rice 200g,Staples,Rice,Kohinoor,1136.41,1056.89,888.13,200g,365,0
+162,India Gate Rice 1L,Staples,Rice,India Gate,473.53,436.44,339.5,1L,365,0
+163,India Gate Rice Pack of 6,Staples,Rice,India Gate,953.8,877.17,626.77,Pack of 6,365,0
+164,Daawat Rice 100g,Staples,Rice,Daawat,222.4,200.48,158.85,100g,365,0
+165,Fortune Rice 500g,Staples,Rice,Fortune,1150.28,1117.49,850.66,500g,365,0
+166,Daawat Rice 1kg,Staples,Rice,Daawat,1039.87,948.08,821.31,1kg,365,0
+167,Daawat Rice 500g,Staples,Rice,Daawat,279.88,256.18,195.08,500g,365,0
+168,Kohinoor Rice 250g,Staples,Rice,Kohinoor,1058.37,1034.08,754.81,250g,365,0
+169,Fortune Dals & Pulses 500g,Staples,Dals & Pulses,Fortune,288.12,285.37,175.01,500g,365,0
+170,Fortune Dals & Pulses 500ml,Staples,Dals & Pulses,Fortune,100.41,94.47,73.07,500ml,365,0
+171,Tata Sampann Dals & Pulses 250g,Staples,Dals & Pulses,Tata Sampann,208.16,197.28,137.82,250g,365,0
+172,Tata Sampann Dals & Pulses Pack of 6,Staples,Dals & Pulses,Tata Sampann,204.55,202.52,131.99,Pack of 6,365,0
+173,Tata Sampann Dals & Pulses Pack of 6,Staples,Dals & Pulses,Tata Sampann,103.22,94.82,83.35,Pack of 6,365,0
+174,24 Mantra Dals & Pulses 1kg,Staples,Dals & Pulses,24 Mantra,353.38,343.35,225.18,1kg,365,0
+175,Fortune Dals & Pulses Single,Staples,Dals & Pulses,Fortune,252.21,237.4,189.07,Single,365,0
+176,24 Mantra Dals & Pulses Single,Staples,Dals & Pulses,24 Mantra,368.94,347.92,300.91,Single,365,0
+177,Fortune Dals & Pulses 500g,Staples,Dals & Pulses,Fortune,156.35,141.39,98.28,500g,365,0
+178,24 Mantra Dals & Pulses 1kg,Staples,Dals & Pulses,24 Mantra,363.27,352.27,295.19,1kg,365,0
+179,Fortune Dals & Pulses 100g,Staples,Dals & Pulses,Fortune,165.82,165.52,105.83,100g,365,0
+180,Fortune Dals & Pulses 500ml,Staples,Dals & Pulses,Fortune,394.51,365.16,272.51,500ml,365,0
+181,Dhara Edible Oil 1kg,Staples,Edible Oil,Dhara,759.75,734.34,504.81,1kg,365,0
+182,Saffola Edible Oil 1L,Staples,Edible Oil,Saffola,1037.84,941.12,752.67,1L,365,0
+183,Sundrop Edible Oil Pack of 6,Staples,Edible Oil,Sundrop,1405.46,1296.77,976.14,Pack of 6,365,0
+184,Fortune Edible Oil Single,Staples,Edible Oil,Fortune,1149.55,1037.57,763.98,Single,365,0
+185,Dhara Edible Oil 100g,Staples,Edible Oil,Dhara,1333.79,1323.25,875.0,100g,365,0
+186,Dhara Edible Oil 250g,Staples,Edible Oil,Dhara,622.87,590.97,463.71,250g,365,0
+187,Saffola Edible Oil 200g,Staples,Edible Oil,Saffola,1305.26,1204.55,877.37,200g,365,0
+188,Fortune Edible Oil 200g,Staples,Edible Oil,Fortune,196.7,178.44,158.98,200g,365,0
+189,Saffola Edible Oil 1L,Staples,Edible Oil,Saffola,425.0,401.7,274.21,1L,365,0
+190,Fortune Edible Oil 250g,Staples,Edible Oil,Fortune,615.58,556.18,401.37,250g,365,0
+191,Sundrop Edible Oil 250g,Staples,Edible Oil,Sundrop,492.02,477.59,365.33,250g,365,0
+192,Sundrop Edible Oil Single,Staples,Edible Oil,Sundrop,1016.7,968.07,671.69,Single,365,0
+193,Dettol Soap & Body Wash 1kg,Personal Care,Soap & Body Wash,Dettol,96.15,88.96,72.05,1kg,365,0
+194,Nivea Soap & Body Wash 1kg,Personal Care,Soap & Body Wash,Nivea,286.84,279.71,203.15,1kg,365,0
+195,Pears Soap & Body Wash Pack of 6,Personal Care,Soap & Body Wash,Pears,224.71,204.28,152.65,Pack of 6,365,0
+196,Pears Soap & Body Wash 200g,Personal Care,Soap & Body Wash,Pears,116.22,108.43,74.4,200g,365,0
+197,Dove Soap & Body Wash 500ml,Personal Care,Soap & Body Wash,Dove,274.39,251.69,218.79,500ml,365,0
+198,Lux Soap & Body Wash 200g,Personal Care,Soap & Body Wash,Lux,170.96,166.8,111.06,200g,365,0
+199,Nivea Soap & Body Wash 1L,Personal Care,Soap & Body Wash,Nivea,134.08,126.7,97.71,1L,365,0
+200,Lux Soap & Body Wash 250g,Personal Care,Soap & Body Wash,Lux,180.47,164.16,138.59,250g,365,0
+201,Nivea Soap & Body Wash 100g,Personal Care,Soap & Body Wash,Nivea,304.16,292.27,233.54,100g,365,0
+202,Dettol Soap & Body Wash 1L,Personal Care,Soap & Body Wash,Dettol,264.33,238.59,171.24,1L,365,0
+203,Dove Soap & Body Wash 200g,Personal Care,Soap & Body Wash,Dove,305.0,287.11,191.39,200g,365,0
+204,Lux Soap & Body Wash 100g,Personal Care,Soap & Body Wash,Lux,131.3,121.17,92.57,100g,365,0
+205,Sunsilk Shampoo 250g,Personal Care,Shampoo,Sunsilk,158.87,144.63,105.7,250g,365,0
+206,Head & Shoulders Shampoo 200g,Personal Care,Shampoo,Head & Shoulders,228.9,208.51,146.85,200g,365,0
+207,Pantene Shampoo 500ml,Personal Care,Shampoo,Pantene,134.25,127.51,81.79,500ml,365,0
+208,Tresemme Shampoo 1L,Personal Care,Shampoo,Tresemme,392.21,383.83,269.62,1L,365,0
+209,Pantene Shampoo 1L,Personal Care,Shampoo,Pantene,527.99,510.97,339.0,1L,365,0
+210,Head & Shoulders Shampoo Single,Personal Care,Shampoo,Head & Shoulders,258.63,246.54,160.01,Single,365,0
+211,Pantene Shampoo 500g,Personal Care,Shampoo,Pantene,505.04,468.83,319.1,500g,365,0
+212,Tresemme Shampoo 100g,Personal Care,Shampoo,Tresemme,302.37,288.19,246.58,100g,365,0
+213,Head & Shoulders Shampoo 250g,Personal Care,Shampoo,Head & Shoulders,253.99,242.35,184.83,250g,365,0
+214,Tresemme Shampoo 1kg,Personal Care,Shampoo,Tresemme,661.38,648.42,430.76,1kg,365,0
+215,Pantene Shampoo 200ml,Personal Care,Shampoo,Pantene,298.52,281.64,206.46,200ml,365,0
+216,Sunsilk Shampoo 500g,Personal Care,Shampoo,Sunsilk,450.16,418.98,274.82,500g,365,0
+217,Colgate Oral Care 500ml,Personal Care,Oral Care,Colgate,71.7,68.38,43.96,500ml,365,0
+218,Pepsodent Oral Care 250g,Personal Care,Oral Care,Pepsodent,204.66,200.29,130.92,250g,365,0
+219,Closeup Oral Care Pack of 4,Personal Care,Oral Care,Closeup,185.78,172.1,117.21,Pack of 4,365,0
+220,Colgate Oral Care 500g,Personal Care,Oral Care,Colgate,141.4,141.29,97.62,500g,365,0
+221,Sensodyne Oral Care Single,Personal Care,Oral Care,Sensodyne,58.01,53.98,46.12,Single,365,0
+222,Sensodyne Oral Care 200ml,Personal Care,Oral Care,Sensodyne,215.52,200.25,133.29,200ml,365,0
+223,Pepsodent Oral Care 100g,Personal Care,Oral Care,Pepsodent,160.67,159.98,101.11,100g,365,0
+224,Pepsodent Oral Care 200g,Personal Care,Oral Care,Pepsodent,47.78,47.17,36.55,200g,365,0
+225,Sensodyne Oral Care Pack of 6,Personal Care,Oral Care,Sensodyne,119.31,113.88,89.81,Pack of 6,365,0
+226,Closeup Oral Care Pack of 4,Personal Care,Oral Care,Closeup,212.92,192.33,158.08,Pack of 4,365,0
+227,Sensodyne Oral Care 250g,Personal Care,Oral Care,Sensodyne,193.96,178.4,121.66,250g,365,0
+228,Closeup Oral Care 100g,Personal Care,Oral Care,Closeup,58.22,53.52,41.7,100g,365,0
+229,Olay Skincare Single,Personal Care,Skincare,Olay,1376.75,1248.43,937.25,Single,365,0
+230,Olay Skincare 500ml,Personal Care,Skincare,Olay,1055.57,996.62,817.16,500ml,365,0
+231,Minimalist Skincare Pack of 4,Personal Care,Skincare,Minimalist,1177.91,1168.09,793.19,Pack of 4,365,0
+232,Olay Skincare Pack of 6,Personal Care,Skincare,Olay,492.86,466.82,329.57,Pack of 6,365,0
+233,Lakme Skincare 200ml,Personal Care,Skincare,Lakme,220.72,218.97,145.14,200ml,365,0
+234,Nivea Skincare 100g,Personal Care,Skincare,Nivea,423.97,410.61,263.29,100g,365,0
+235,Lakme Skincare 200g,Personal Care,Skincare,Lakme,225.26,204.19,183.85,200g,365,0
+236,Lakme Skincare 100g,Personal Care,Skincare,Lakme,671.73,643.93,459.02,100g,365,0
+237,Plum Skincare 100g,Personal Care,Skincare,Plum,461.71,417.86,289.45,100g,365,0
+238,Minimalist Skincare 100g,Personal Care,Skincare,Minimalist,1483.95,1476.48,1203.33,100g,365,0
+239,Plum Skincare Pack of 6,Personal Care,Skincare,Plum,1312.52,1238.8,1025.4,Pack of 6,365,0
+240,Olay Skincare 500g,Personal Care,Skincare,Olay,945.39,941.84,637.54,500g,365,0
+241,Surf Excel Detergent Pack of 6,Household,Detergent,Surf Excel,309.12,303.73,218.51,Pack of 6,365,0
+242,Surf Excel Detergent 100g,Household,Detergent,Surf Excel,760.26,749.66,484.79,100g,365,0
+243,Henko Detergent Pack of 6,Household,Detergent,Henko,566.32,548.68,413.28,Pack of 6,365,0
+244,Henko Detergent 1kg,Household,Detergent,Henko,296.58,269.78,199.96,1kg,365,0
+245,Henko Detergent 1L,Household,Detergent,Henko,683.76,635.37,508.19,1L,365,0
+246,Ariel Detergent Single,Household,Detergent,Ariel,464.44,450.66,335.85,Single,365,0
+247,Henko Detergent Pack of 6,Household,Detergent,Henko,147.67,139.31,114.84,Pack of 6,365,0
+248,Tide Detergent 200ml,Household,Detergent,Tide,607.35,584.32,493.11,200ml,365,0
+249,Henko Detergent 1L,Household,Detergent,Henko,207.72,189.76,142.81,1L,365,0
+250,Ariel Detergent 1L,Household,Detergent,Ariel,750.09,684.66,469.0,1L,365,0
+251,Tide Detergent 500g,Household,Detergent,Tide,516.66,478.07,396.04,500g,365,0
+252,Ariel Detergent 1kg,Household,Detergent,Ariel,604.4,592.62,473.45,1kg,365,0
+253,Harpic Cleaners 500ml,Household,Cleaners,Harpic,97.17,94.05,69.02,500ml,365,0
+254,Domex Cleaners 250g,Household,Cleaners,Domex,366.04,354.18,297.2,250g,365,0
+255,Domex Cleaners 100g,Household,Cleaners,Domex,357.85,331.98,214.79,100g,365,0
+256,Colin Cleaners 1kg,Household,Cleaners,Colin,366.23,337.97,299.01,1kg,365,0
+257,Harpic Cleaners 100g,Household,Cleaners,Harpic,216.95,207.62,144.95,100g,365,0
+258,Colin Cleaners 500ml,Household,Cleaners,Colin,253.57,239.01,193.42,500ml,365,0
+259,Harpic Cleaners 500ml,Household,Cleaners,Harpic,158.88,153.68,120.49,500ml,365,0
+260,Harpic Cleaners Single,Household,Cleaners,Harpic,128.26,116.31,98.89,Single,365,0
+261,Domex Cleaners 500g,Household,Cleaners,Domex,214.51,202.24,146.92,500g,365,0
+262,Colin Cleaners 500ml,Household,Cleaners,Colin,150.24,148.67,123.19,500ml,365,0
+263,Colin Cleaners 1L,Household,Cleaners,Colin,342.47,335.39,272.59,1L,365,0
+264,Colin Cleaners 1L,Household,Cleaners,Colin,370.36,368.39,237.87,1L,365,0
+265,Premier Tissues & Paper 1L,Household,Tissues & Paper,Premier,223.73,215.57,158.08,1L,365,0
+266,Premier Tissues & Paper 200ml,Household,Tissues & Paper,Premier,184.35,166.75,145.04,200ml,365,0
+267,Premier Tissues & Paper Single,Household,Tissues & Paper,Premier,96.3,92.75,75.02,Single,365,0
+268,Premier Tissues & Paper 250g,Household,Tissues & Paper,Premier,107.4,106.97,80.68,250g,365,0
+269,Solimo Tissues & Paper Pack of 4,Household,Tissues & Paper,Solimo,215.85,194.89,165.55,Pack of 4,365,0
+270,Origami Tissues & Paper 500g,Household,Tissues & Paper,Origami,80.84,79.43,64.91,500g,365,0
+271,Origami Tissues & Paper 500g,Household,Tissues & Paper,Origami,196.46,185.48,128.79,500g,365,0
+272,Solimo Tissues & Paper 500g,Household,Tissues & Paper,Solimo,282.3,278.39,194.62,500g,365,0
+273,Solimo Tissues & Paper Single,Household,Tissues & Paper,Solimo,100.13,90.92,74.23,Single,365,0
+274,Solimo Tissues & Paper 200ml,Household,Tissues & Paper,Solimo,174.21,172.91,109.35,200ml,365,0
+275,Premier Tissues & Paper Pack of 4,Household,Tissues & Paper,Premier,235.41,231.34,168.84,Pack of 4,365,0
+276,Premier Tissues & Paper 200ml,Household,Tissues & Paper,Premier,72.03,66.12,54.07,200ml,365,0
+277,Sumeru Frozen Snacks 1kg,Frozen Foods,Frozen Snacks,Sumeru,339.84,311.11,244.12,1kg,180,0
+278,McCain Frozen Snacks 500ml,Frozen Foods,Frozen Snacks,McCain,160.6,151.7,121.83,500ml,180,0
+279,McCain Frozen Snacks 1L,Frozen Foods,Frozen Snacks,McCain,319.95,303.81,239.77,1L,180,0
+280,McCain Frozen Snacks Pack of 4,Frozen Foods,Frozen Snacks,McCain,136.79,124.41,111.84,Pack of 4,180,0
+281,Sumeru Frozen Snacks 1L,Frozen Foods,Frozen Snacks,Sumeru,262.19,253.54,201.67,1L,180,0
+282,ITC Master Chef Frozen Snacks Pack of 6,Frozen Foods,Frozen Snacks,ITC Master Chef,291.89,270.85,178.57,Pack of 6,180,0
+283,ITC Master Chef Frozen Snacks 100g,Frozen Foods,Frozen Snacks,ITC Master Chef,459.79,451.59,365.69,100g,180,0
+284,McCain Frozen Snacks 500g,Frozen Foods,Frozen Snacks,McCain,231.58,209.42,177.45,500g,180,0
+285,ITC Master Chef Frozen Snacks Pack of 4,Frozen Foods,Frozen Snacks,ITC Master Chef,156.76,149.12,122.68,Pack of 4,180,0
+286,McCain Frozen Snacks Single,Frozen Foods,Frozen Snacks,McCain,361.79,360.21,266.48,Single,180,0
+287,ITC Master Chef Frozen Snacks Pack of 4,Frozen Foods,Frozen Snacks,ITC Master Chef,388.68,357.18,237.87,Pack of 4,180,0
+288,ITC Master Chef Frozen Snacks 250g,Frozen Foods,Frozen Snacks,ITC Master Chef,417.63,385.91,264.55,250g,180,0
+289,Mother Dairy Ice Cream 100g,Frozen Foods,Ice Cream,Mother Dairy,531.31,528.41,426.71,100g,365,1
+290,Kwality Walls Ice Cream 500ml,Frozen Foods,Ice Cream,Kwality Walls,85.89,83.82,59.25,500ml,365,1
+291,Kwality Walls Ice Cream 1kg,Frozen Foods,Ice Cream,Kwality Walls,57.18,56.79,45.92,1kg,365,1
+292,Kwality Walls Ice Cream Single,Frozen Foods,Ice Cream,Kwality Walls,422.78,387.02,333.39,Single,365,1
+293,Mother Dairy Ice Cream Pack of 6,Frozen Foods,Ice Cream,Mother Dairy,645.52,610.81,466.67,Pack of 6,365,1
+294,Kwality Walls Ice Cream 250g,Frozen Foods,Ice Cream,Kwality Walls,198.55,180.38,134.18,250g,365,1
+295,Mother Dairy Ice Cream 200ml,Frozen Foods,Ice Cream,Mother Dairy,150.28,146.95,91.72,200ml,365,1
+296,Mother Dairy Ice Cream 500g,Frozen Foods,Ice Cream,Mother Dairy,202.22,190.22,125.27,500g,365,1
+297,Kwality Walls Ice Cream 1L,Frozen Foods,Ice Cream,Kwality Walls,59.33,55.52,38.17,1L,365,1
+298,Vadilal Ice Cream Pack of 6,Frozen Foods,Ice Cream,Vadilal,493.27,450.21,386.93,Pack of 6,365,1
+299,Amul Ice Cream Single,Frozen Foods,Ice Cream,Amul,517.54,496.38,315.37,Single,365,1
+300,Amul Ice Cream 200g,Frozen Foods,Ice Cream,Amul,356.2,352.48,237.09,200g,365,1
